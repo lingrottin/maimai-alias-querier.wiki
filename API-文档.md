@@ -153,5 +153,5 @@ POST /api/review/reject
 - 会出现在
   - 400 Bad Request
   - 403 Forbidden
-  - 404 File or resource not found
+  - 404 Not found
   - 500 Internal server error
